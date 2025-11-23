@@ -1,172 +1,121 @@
 ---
 # Display name
-title: Alex Johnson
-
-# Name pronunciation (optional)
-name_pronunciation: ''
+title: Zineb Kadrif
 
 # Full name (for SEO)
-first_name: Alex
-last_name: Johnson
+first_name: Zineb
+last_name: Kadrif
 
 # Pronouns (optional)
-pronouns: he/him
+pronouns: she/her
 
-# Status emoji
-status:
-  icon: 🚀
+# Location
+address:
+  city: Casablanca
+  country: Morocco
 
-# Is this the primary user of the site?
-superuser: true
-
-# Highlight the author in author lists? (true/false)
-highlight_name: true
-
-# Role/position/tagline
-role: Senior AI Research Scientist
-
-# Organizations/Affiliations to display in Biography blox
-organizations:
-  - name: Meta AI
-    url: https://ai.meta.com/
-
-# Social network links
-# Need to use another icon? Simply download the SVG icon to your `assets/media/icons/` folder.
-profiles:
-  - icon: at-symbol
-    url: 'mailto:alex.johnson@meta.com'
-    label: E-mail Me
-  - icon: brands/x
-    url: https://twitter.com/AlexAIResearch
-  - icon: brands/github
-    url: https://github.com/alexjohnsonai
+# Contact
+email: zinebkadrif.7@gmail.com
+links:
   - icon: brands/linkedin
-    url: https://www.linkedin.com/in/alexjohnsonai/
-  - icon: academicons/google-scholar
-    url: https://scholar.google.com/citations?user=alexjohnson
-  - icon: academicons/orcid
-    url: https://orcid.org/0000-0002-1825-0097
+    icon_pack: fab
+    name: LinkedIn
+    url: https://www.linkedin.com/in/zinebkadrif
 
-interests:
-  - Large Language Models
-  - Computer Vision
-  - Reinforcement Learning
-  - AI Ethics
+# Summary / Bio
+bio: >
+  Human-Centered Design thinker specializing in Visual Communication and Digital Media.
+  Strong knowledge of human psychology, branding and marketing communication strategies.
+  Curious, passionate and committed to teamwork and delivering meaningful digital impact.
 
+# Professional Roles
+roles:
+  - Visual Communication Specialist
+  - Digital Media Designer
+  - UX & UI Design Enthusiast
+
+# Education
 education:
-  - area: PhD Computer Science (AI Focus)
-    institution: Stanford University
-    icon: ""
-    date_start: 2015-09-01
-    date_end: 2019-06-30
-    summary: |
-      Thesis on _Scaling Laws for Neural Language Models_. Supervised by Prof. Andrew Ng. Published 5 papers in NeurIPS and ICML, with 2 best paper awards.
-    button:
-      text: 'Read Thesis'
-      url: 'https://example.com/thesis.pdf'
-  - area: MS Computer Science
-    institution: Carnegie Mellon University
-    icon: ""
-    date_start: 2013-09-01
-    date_end: 2015-05-31
-    summary: |
-      GPA: 4.0/4.0
+  courses:
+    - course: Master of Arts in Communication Studies & Digital Media
+      institution: Al Akhawayn University in Ifrane
+      year: 2023
+      specialization: Visual Communications & Digital Design
 
-      Specialized in machine learning and robotics.
-  - area: BS Computer Science
-    institution: MIT
-    icon: ""
-    date_start: 2009-09-01
-    date_end: 2013-05-31
-    summary: |
-      GPA: 3.9/4.0
+    - course: Bachelor of Arts in Communication Studies
+      institution: Al Akhawayn University in Ifrane
+      year: 2021
+      specialization: Media Production
+      minor: Psychology
 
-      Minored in Mathematics. President of AI Club.
+    - course: Certificate in Branding & UX Design
+      institution: Al Akhawayn University in Ifrane
+      year: 2020
 
-work:
-  - position: Senior AI Research Scientist
-    company_name: Meta AI
-    company_url: 'https://ai.meta.com/'
-    icon: ''
-    date_start: 2020-01-01
-    date_end: ''
-    summary: |2-
-      Leading research on multimodal AI systems. Contributed to Llama 2 and other open-source models. 50+ citations in 3 years.
-  - position: AI Research Intern
-    company_name: OpenAI
-    company_url: 'https://openai.com/'
-    icon: ''
-    date_start: 2019-06-01
-    date_end: 2019-12-31
+# Experience
+experience:
+  - title: Communication & Digital Marketing Assistant
+    company: Inara Distribution
+    date_start: 2024-03-01
+    date_end: 2025-11-01
+    location: Casablanca, Morocco
     summary: |
-      Worked on GPT-3 scaling. Co-authored paper on prompt engineering.
+      - Managed social media platforms via Meta Business Suite as Community & Social Media Manager
+      - Created visual and written content for BRICOMA and ORA (flyers, brochures, reels, catalogs)
+      - Designed marketing materials and in-store layouts for the luxury brand ORA
+      - Optimized content using SEO best practices
+      - Handled product listing on Jumia Vendor, DestockLight, and Luxalight
+
+# Projects
+projects:
+  - title: UX & UI Redesign – Moteur
+    date: 2022-02-01
+    summary: Remodeled the website into a user-friendly application to increase visitors by 30%.
+
+  - title: Capstone Project – Bardahl
+    date: 2021-05-01
+    summary: Developed a full communication strategy, visual identity, and advertisement prototype.
+
+  - title: Digital Advertisement – Ifrane Delivery
+    date: 2021-01-01
+    summary: Designed packaging, created promotional videos, managed social media, and built a blog.
+
+  - title: Internship Project – Raffi’Art
+    date: 2020-05-01
+    summary: Created brand visuals (logo, business cards, website design) and social media content.
+
+  - title: UI & UX Website – Foodie Restaurant
+    date: 2020-02-01
+    summary: Built an accessible website using HTML/CSS to boost customer engagement by 40%.
+
+  - title: Branding & UX Design – Fenik
+    date: 2019-12-01
+    summary: Contributed to brand strategy, visual identity, storytelling, and persona creation.
 
 # Skills
-# Add your own SVG icons to `assets/media/icons/`
 skills:
-  - name: Technical Skills
-    items:
-      - name: Python & PyTorch
-        description: ''
-        percent: 95
-        icon: code-bracket
-      - name: Machine Learning
-        description: ''
-        percent: 100
-        icon: chart-bar
-      - name: Cloud Computing (AWS/GCP)
-        description: ''
-        percent: 85
-        icon: cloud
-  - name: Hobbies
-    color: '#eeac02'
-    color_border: '#f0bf23'
-    items:
-      - name: Hiking in the Rockies
-        description: ''
-        percent: 80
-        icon: person-simple-walk
-      - name: Building Custom PCs
-        description: ''
-        percent: 90
-        icon: cpu-chip
-      - name: Sci-Fi Reading
-        description: ''
-        percent: 70
-        icon: book-open
+  - Adobe Photoshop
+  - Adobe Illustrator
+  - Adobe InDesign
+  - Adobe Premiere Pro
+  - Figma
+  - Canva
+  - WordPress, Wix, Weebly, Shopify
+  - Basic HTML/CSS
+  - SEO Optimization
+  - Social Media Management
+  - Microsoft Office
 
+# Languages
 languages:
-  - name: English
-    percent: 100
-  - name: Spanish
-    percent: 50
-
-# Awards.
-#   Add/remove as many awards below as you like.
-#   Only `title`, `awarder`, and `date` are required.
-#   Begin multi-line `summary` with YAML's `|` or `|2-` multi-line prefix and indent 2 spaces below.
-awards:
-  - title: Best Paper Award
-    url: https://neurips.cc/
-    date: '2022-12-01'
-    awarder: NeurIPS
-    icon: hero/trophy
-    summary: |
-      Awarded for groundbreaking work on efficient training of large models.
-  - title: AI Innovation Grant
-    url: https://www.nsf.gov/
-    date: '2021-06-15'
-    awarder: National Science Foundation
-    icon: hero/currency-dollar
-    summary: |
-      $500,000 grant for research in ethical AI development.
-  - title: Outstanding PhD Thesis
-    url: https://www.stanford.edu/
-    date: '2019-06-30'
-    awarder: Stanford University
-    icon: hero/academic-cap
-    summary: |
-      Recognized for contributions to scaling laws in deep learning.
+  - language: Arabic
+    level: Native
+  - language: English
+    level: Fluent
+  - language: French
+    level: Advanced
 ---
 
-Alex Johnson is a Senior AI Research Scientist at Meta AI, where he leads groundbreaking work on large language models and multimodal systems. His research has been published in top conferences like NeurIPS and ICML, with over 10,000 citations. Alex is passionate about pushing the boundaries of AI while ensuring ethical development. Outside of work, he enjoys hiking in the Rockies, building custom PCs, and mentoring the next generation of AI talent.
+Hi, I'm **Zineb** — a Visual Communication and Digital Media specialist.
+I love transforming ideas into meaningful visuals, building human-centered designs, and crafting digital content that helps brands grow.
+
